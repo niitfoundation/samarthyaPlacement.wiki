@@ -79,3 +79,29 @@
 #### verify-email
 - contains the UI component that sends a verification email to verify the user
 
+### services
+- contains all the services that are required in the client end
+
+#### auth.guard and authentication.service 
+- they are the services that are responsible for authenticating the user
+
+#### candidate-search.service
+- they are the services that are responsible for search candidate feature in coordinator portal
+
+#### customnode.service
+- these services allow adding, editing and deleting any profession, jobRole etc. 
+
+#### data.service 
+- fetches data to snackbar as required that is not a valid user or unauthorized user etc.
+
+#### email.service
+- consists services for resetting the password and for sending email
+
+#### json-data.service
+- consists of services to fetch data regarding locations, centres, languages etc.
+
+#### graphData.service
+- consists of service to fetch graph data available
+
+#### placement-register.service
+- consists of services to add a user/admin after registration

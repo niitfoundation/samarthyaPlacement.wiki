@@ -26,7 +26,7 @@
 - yet to be written
 
 #### event-post
--yet to be written
+- yet to be written
 
 #### forget-password
 - contains UI for forgot password

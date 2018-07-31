@@ -29,4 +29,53 @@
 -yet to be written
 
 #### forget-password
-- contains UI for forgot password click
+- contains UI for forgot password
+
+#### import-candidate
+- contains UI for the import candidates feature of coordinator portal and allows only JSON file to import
+
+#### job-post
+- yet to be written
+
+#### job-roles
+- contains UI that helps to add, edit and delete the job-roles available controlled by the admin
+
+#### languages
+- contains UI that helps to add, edit and delete the languages available controlled by the admin
+
+#### locations
+- contains UI that helps to add, edit and delete the locations available controlled by the admin
+
+#### login
+- this component contains the UI for login into coordinator portal
+
+#### password-reset
+- this component contains UI for password reset feature
+
+#### placementHistoryForm
+- this component contains UI for the placementHistory form which opens up only when the admin searches a candidate to check his/her placement details by clicking Detailed profile view
+
+#### postlogin-registration
+- this component contains the UI for header and footer layout post login
+
+#### prelogin-registration-layout
+- this component contains the UI for login header and footer
+
+#### professions
+- contains UI that helps to add, edit and delete the professions available controlled by the admin
+
+#### profileDetail
+- contains the UI component that is displayed after clicking the Detailed Profile View where the coordinator or admin can edit the placement details of a candidate
+
+#### qualifications
+- contains UI that helps to add, edit and delete the qualifications available controlled by the admin 
+
+#### skills
+- contains UI that helps to add, edit and delete the skills available controlled by the admin
+
+#### stackBarGraph
+- contains the UI of stacked bar graph showing details of number of students placed, yet unplaced, inprogress etc.
+
+#### verify-email
+- contains the UI component that sends a verification email to verify the user
+

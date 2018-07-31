@@ -105,3 +105,5 @@
 
 #### placement-register.service
 - consists of services to add a user/admin after registration
+
+### contains package.json file, tslint and tsconfig files, app.module and app-routing files
